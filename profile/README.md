@@ -26,4 +26,4 @@ Modern AI agents need to transact, not just communicate. Nuez provides the primi
 
 ## Contact
 
-Questions or partnership inquiries: reach us at [nuez.app](https://nuez.app)
+Questions or partnership inquiries: reach us at [nuez.app](https://nuez.app) or [hola@nuez.app](mailto:hola@nuez.app)
